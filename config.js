@@ -90,9 +90,9 @@ window.CONFIG = {
   // mostrarTexto: true mostra “Voltar”; false deixa apenas a área clicável.
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
-    dresscode: { mostrarTexto:true, posicao: {left:3.7,top:1.5,width:20,height:6} },
-    presentes: { mostrarTexto:false, posicao: {"left":26.040274311102237,"top":73.12821282445887,"width":47.23002570886582,"height":5.843731969629566} },
-    manual: { mostrarTexto:false, posicao: {"left":29.054620107827475,"top":83.54832909678068,"width":41.87858800918531,"height":6.345230096477161} }
+    presentes: { mostrarTexto:false, posicao: {"left":21.950817442092653,"top":85.21106646730155,"width":56.02234861721246,"height":5.95880501032602} },
+    dresscode: { mostrarTexto:false, posicao: {"left":23.533875174720446,"top":87.34579870145775,"width":52.10223018170926,"height":5.654772098400399} },
+    manual: { mostrarTexto:false, posicao: {"left":23.738329298123002,"top":88.0362479200243,"width":51.897744858226844,"height":5.194482130492145} }
   },
 
   // ----- POSIÇÃO DOS BOTÕES NA TELA PRINCIPAL ----------------------------
@@ -101,11 +101,11 @@ window.CONFIG = {
   //   left/top: canto superior esquerdo do botão
   //   width/height: tamanho do botão
     hotspots: {
-    confirm: { left:18, top:60, width:16, height:8.6 },
-    map: { left:42, top:60, width:16, height:8.6 },
-    gift: { left:66, top:60, width:16, height:8.6 },
-    dress: { left:28, top:73.4, width:16, height:8.6 },
-    manual: { left:56, top:73.4, width:16, height:8.6 }
+        confirm: { left:12.274769743410545, top:58.96433385422168, width:20.089456869009584, height:10.441203769184217 },
+        map: { left:39.34184679512779, top:58.61910595262208, width:20.90735136281949, height:10.095971477829497 },
+        gift: { left:67.0223642172524, top:58.73417899331853, width:20.90735136281949, height:10.326121948977525 },
+        dress: { left:25.341846795127797, top:72.36432507471145, width:21.520760533146966, height:10.556276809880671 },
+        manual: { left:54.1597412889377, top:72.36432507471145, width:20.293926592452078, height:10.326121948977525 }
   },
 
   // ----- CONTAGEM REGRESSIVA ---------------------------------------------
