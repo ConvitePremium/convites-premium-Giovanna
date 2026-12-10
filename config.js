@@ -63,7 +63,7 @@ window.CONFIG = {
   pix: {
     ativo: true,
     chave: "21966598342",
-    posicao: {"left":13.732891748202876,"top":80.11047152379024,"width":71.72523025658946,"height":3.5970037463048135}
+    posicao: {"left":12.710527530950479,"top":74.81703263616122,"width":74.79232290834665,"height":6.58894670196381}
   },
    
   // ----- TEXTOS DOS BOTÕES -----------------------------------------------
@@ -90,9 +90,9 @@ window.CONFIG = {
   // mostrarTexto: true mostra “Voltar”; false deixa apenas a área clicável.
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
-    presentes: { mostrarTexto:false, posicao: {"left":21.950817442092653,"top":87.28240753836845,"width":55.613393570287535,"height":5.153276166430365} },
-    dresscode: { mostrarTexto:false, posicao: {"left":24.965178838857828,"top":89.18699369113173,"width":49.44409257687699,"height":4.273869271512236} },
-    manual: { mostrarTexto:false, posicao: {"left":23.738329298123002,"top":88.0362479200243,"width":51.897744858226844,"height":5.194482130492145} }
+    presentes: { mostrarTexto:false, posicao: {"left":23.791076153154954,"top":86.24673261307989,"width":51.52393670127795,"height":5.3834222478232725} },
+    dresscode: { mostrarTexto:false, posicao: {"left":24.556239391972845,"top":87.5759535623609,"width":50.26198707068689,"height":5.194462376594107} },
+    manual: { mostrarTexto:false, posicao: {"left":23.738329298123002,"top":88.0362479200243,"width":51.897744858226844,"height":5.194482130492145} },
   },
 
   // ----- POSIÇÃO DOS BOTÕES NA TELA PRINCIPAL ----------------------------
