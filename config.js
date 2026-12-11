@@ -91,8 +91,8 @@ window.CONFIG = {
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
     presentes: { mostrarTexto:false, posicao: {"left":23.791076153154954,"top":86.24673261307989,"width":51.52393670127795,"height":5.3834222478232725} },
-    dresscode: { mostrarTexto:false, posicao: {"left":24.556239391972845,"top":87.5759535623609,"width":50.26198707068689,"height":5.194462376594107} },
-    manual: { mostrarTexto:false, posicao: {"left":23.738329298123002,"top":88.0362479200243,"width":51.897744858226844,"height":5.194482130492145} },
+    dresscode: { mostrarTexto:false, posicao: {"left":24.556239391972845,"top":88.95684760973882,"width":50.26198707068689,"height":5.194462376594107} },
+    manual: { mostrarTexto:false, posicao: {"left":23.738329298123002,"top":87.46087393703179,"width":51.897744858226844,"height":5.194482130492145} },
   },
 
   // ----- POSIÇÃO DOS BOTÕES NA TELA PRINCIPAL ----------------------------
@@ -101,11 +101,11 @@ window.CONFIG = {
   //   left/top: canto superior esquerdo do botão
   //   width/height: tamanho do botão
     hotspots: {
-        confirm: { left:12.274769743410545, top:58.96433385422168, width:20.089456869009584, height:10.441203769184217 },
-        map: { left:39.34184679512779, top:58.61910595262208, width:20.90735136281949, height:10.095971477829497 },
-        gift: { left:67.0223642172524, top:58.73417899331853, width:20.90735136281949, height:10.326121948977525 },
-        dress: { left:25.341846795127797, top:72.36432507471145, width:21.520760533146966, height:10.556276809880671 },
-        manual: { left:54.1597412889377, top:72.36432507471145, width:20.293926592452078, height:10.326121948977525 }
+        confirm: { left:11.865814696485625, top:61.03567053553345, width:21.111821086261983, height:8.59999561024488 },
+        map: { left:39.34184679512779, top:60.92060188459211, width:21.520760533146966, height:9.290455803199201 },
+        gift: { left:67.22683394069489, top:61.15075674549526, width:20.90735136281949, height:8.830146081392908 },
+        dress: { left:25.137377071685304, top:73.39999122048977, width:21.520760533146966, height:8.830154860903146 },
+        manual: { left:54.1597412889377, top:73.51507304069646, width:20.70286603933706, height:8.830154860903146 }
   },
 
   // ----- CONTAGEM REGRESSIVA ---------------------------------------------
